@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header>
+            <h1>NEON SNAKE</h1>
+            <div class="scores">
+                <div class="score-box">
+                    <span>SKOR</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-box best">
+                    <span>REKOR</span>
+                    <span id="highScore">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div id="gameOverScreen" class="hidden">
+                <h2>OYUN BİTTİ</h2>
+                <p id="finalScoreText">Skorun: 0</p>
+                <button id="restartBtn">TEKRAR OYNA</button>
+            </div>
+
+            <div id="startScreen">
+                <p>Başlamak için bir tuşa bas</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Yön Tuşları ile Kontrol Et</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
